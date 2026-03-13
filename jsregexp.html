@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var data="hello world";
+            p=/world/                                   //1)literal notation-reg expression
+            document.write(p.test(data)+"<br>")        //test method
+
+        var a1=prompt("enter data");                   //2)construction function-reg expression
+            b=/world/
+            document.write(b.test(a1)+"<br>")           //test method()->pattern checks if it is prsent returns true or returns false
+            document.write(a1.match(b)+"<br>")          //match method()->pattern matches it shows same or shows null
+            document.write(a1.search(b)+"<br>")         //search method()->search pattern returns starting index as 0 or returns -1
+            document.write(a1.replace('w','W')+"<br>")   //replace method()->replace specific char or string
+            document.write(a1.replace('world','hi')) 
+    </script>
+</body>
+</html>

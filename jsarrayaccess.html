@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var num=[10,20,30,40,50];
+        double=num.map((n)=>n*2)
+        document.write("double:"+double+"<br>")
+
+        var data=[12,23,24,35,42,43];
+        even=data.filter((n)=>n%2==0)
+        document.write("even value is:"+even+"<br>")
+
+        var data=[12,23,24,35,42,43];
+        odd=data.some((n)=>n%2!=0)
+        document.write("odd value is:"+odd+"<br>")
+
+        var data=[12,23,24,35,42,43];
+        even=data.every((n)=>n%2==0)
+        document.write("even value is:"+even+"<br>")
+
+        var num=[10,20,30,40,50];
+        sum=num.reduce((n,t)=>t+n)    //to reduce to single result
+        document.write(sum+"<br>")
+
+        var text="hello world";
+        data=Array.from(text)
+        document.write(data)
+    </script>
+</body>
+</html>

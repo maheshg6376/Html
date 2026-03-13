@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var num=10.00;
+        document.write("type num is:"+typeof(num)+"<br>")
+        var text="hello world";
+        document.write("type text is:"+typeof(text)+"<br>")
+        var data=[10,20,30,40,50];
+        document.write("type data is:"+typeof(data)+"<br>")
+
+        //type conversions
+        var a=10;
+        var b=String(a)
+        var c=20
+        var d=b+a+c;
+        var d1=b+(a+c);
+        document.write("value of d:"+d+"<br>");
+        document.write("value of d1:"+d1+"<br>");
+        var text="hello"
+        var num=Number(text)
+        document.write("value of num:"+num+"<br>"+"type of num:"+typeof(num)+"<br>")
+
+        var x=true;
+        var y=Number(true)
+        document.write("value of y:"+y+"<br>")
+        var z=String(a)
+        document.write("value of z-"+z)
+        var date=new Date().toLocaleTimeString();
+        document.write(date)
+
+    </script>
+</body>
+</html>

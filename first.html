@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./extereexample.js">
+        document.write("script.")
+
+    </script>
+    <style>
+        h1
+        {
+            color: red;
+        }
+        #id1{
+            color: green;;
+        }
+        #id2{
+            color: green;;
+        }
+        #id3{
+            color: green;;
+        }
+        #id4{
+            color: green;;
+        }
+    </style>
+    
+</head>
+<body>
+    <h1> this is add:
+        <span id="id1">
+
+        </span>
+    </h1>
+    <h1> this is sub:
+        <span id="id2">
+            
+        </span>
+    </h1>
+    <h1> this is div
+        <span id="id3">
+            
+        </span>
+    </h1>
+    <h1> this is mul:
+        <span id="id4">
+            
+        </span>
+    </h1>
+    <script>
+        //  var a=10;
+        //  {
+        //     var a=20;
+        //     document.write(a+"</br>");
+
+        //  }
+        //  document.write(a);
+
+
+        //  let b=10;
+        //  {
+        //     let b=15;
+        //     // let b=20;
+        //     document.write("</br>inside of the block "+b+"</br>");
+
+        //  }
+
+        
+         var a=10;
+         var b=20;
+        //  document.write("Outside of the block",a+b,"</br>");
+         document.getElementById("id1").innerHTML=a+b;
+          document.getElementById("id2").innerHTML=a-b;
+           document.getElementById("id3").innerHTML=a/b;
+            document.getElementById("id4").innerHTML=a*b;
+
+
+    </script>
+</body>
+</html>

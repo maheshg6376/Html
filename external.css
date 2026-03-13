@@ -1,0 +1,12 @@
+body{
+    background-color: aquamarine;
+    font-family: fantasy;
+}
+h1{
+    color: darkgreen;
+}
+p{
+    color: darkviolet;
+    background-color: darksalmon;
+    margin-left: 10px;
+}

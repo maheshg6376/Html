@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="loaded()" onresize="resized()">
+    <form onsubmit="submitted()" onreset="reseted()">
+    <label>username:</label>
+    <input type="text" /*onchange="changed(this)"*/ required/>
+    <input type="submit" />
+    <input type="reset"/>
+    </form>
+    <script>
+        function changed(ele){
+            alert("data is changed");
+            ele.style.backgroundColor="lightblue";
+        }
+        function submitted(ele){
+            alert("data is submitted successfully");
+        }
+        function reseted(ele){
+            alert("Are you sure you want to reset the form")
+        }
+        function loaded(ele){
+            alert("page is loaded successfully")
+        }
+        function resized(ele){
+            alert("page is resized")
+        }
+    </script>
+</body>
+</html>

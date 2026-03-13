@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function valid(){
+            u=document.forms["myforms"]["user"].value;
+            pw=document.forms["myforms"]["user"].value;
+            pp=/^[A-Z][A-z]+[#$&_@][0-9]{2,}$/g
+            up=/^[A-Z][a-z]+$/g
+            if(!p.test(u)){
+                alert("enter valid username")
+            }
+            else if(!pp.test(pw)){
+                alert("enter valid password")
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myforms" onsubmit="valid()">
+        <label for="">username</label>
+        <input type="text" placeholder="enter username" name="user">
+        <label for="">password</label>
+        <input type="password" placeholder="enter password" name="pwd">
+        <input type="submit">
+    </form>
+</body>
+</html>
+/* username password confirm password email id phone no */

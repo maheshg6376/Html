@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label>username:</label>
+    <input type="text" id="id1" onkeyup="up(this)" onkeydown="down(this)" onfocus="focused(this)"/><br>
+    <label>password</label>
+    <input type="password" onkeyup="up(this)" onkeydown="down(this)" onblur="blurred(this)"/>
+    <script>
+        function up(ele){
+            ele.style.backgroundColor="green";
+        }
+        function down(ele1){
+            ele1.style.backgroundColor="orange";
+        }
+        function focused(ele){
+            ele.style.backgroundColor="yellow";
+        }
+        function blurred(ele){
+            ele.style.backgroundColor="blue";
+        }
+    </script>
+</body>
+</html>
